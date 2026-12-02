@@ -1,0 +1,1 @@
+#Agar o‘zidan tashqari barcha musbat bo‘luvchilar yig‘indisi sonning o‘ziga teng bo‘lsa → Perfect, aks holda Not Perfect.
